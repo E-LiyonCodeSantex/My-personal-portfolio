@@ -32,7 +32,7 @@ Feel free to reach out via:
 
 Email: chineduezemwho@gmail.com
 
-WhatsApp: +2347031246600
+WhatsApp: [+2347031246600](https://http://www.wa.me/+2347031246600)
 
 Facebook: [chineduezemuonye](https://www.facebook.com/share/1GVLZFq85e/)
 
